@@ -6,3 +6,6 @@ data/*
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# the estate's land data are private: keep maps made from them out of the repo
+figures/estate_*
