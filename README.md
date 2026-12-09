@@ -78,9 +78,11 @@ flowchart LR
 
 ```
 .
-├── data/          # data (not publicly available)
-├── figures/       # figures used in this README and in publications
-├── notebooks/     # Jupyter notebooks for exploratory analysis
+├── data/             # data (not publicly available)
+├── docs/             # notes, GSNZ 2026 abstract and poster
+├── figures/          # figures used in this README and in publications
+├── notebooks/        # Jupyter notebooks, run 01 to 05 in order (see notebooks/README.md)
+├── environment.yml   # conda environment: conda env create -f environment.yml
 └── README.md
 ```
 
