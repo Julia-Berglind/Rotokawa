@@ -1,4 +1,4 @@
-"""Matrix imaging of the BDT, shared by 05 (fully converged correlations) and 06 (with noise).
+"""Matrix imaging of the BDT, shared by 04 (fully converged correlations) and 05 (with noise).
 
 The Earth is the velocity model of 01 with a dome-shaped BDT zone in which Vp is DVP higher. The zone is turned into
 Born scatterers, echoes are made between every pair of stations that record at the same time (the reflection
@@ -14,7 +14,7 @@ water replaced by the nearest free dry site).
     out = mi.run_design("phased: interleaved", "dome")
     out["image"], out["phases"], out["score"]
 
-06 adds correlation noise with run_design(..., noise=mi.noise_model(level)). A noise function is called as
+05 adds correlation noise with run_design(..., noise=mi.noise_model(level)). A noise function is called as
 noise(R, ids, phases, days, t_now) -> R, where days are the days each pair recorded together up to day t_now.
 """
 

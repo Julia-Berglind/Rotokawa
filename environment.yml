@@ -27,6 +27,3 @@ dependencies:
   - notebook
   - ipykernel
   - nbstripout
-  - pip
-  - pip:
-      - -e .
