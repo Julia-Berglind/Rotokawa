@@ -1,6 +1,6 @@
 # Notebooks
 
-Run 01 to 05 in order; each reads what the ones before it wrote to `data/`. A0 and A1 are maps.
+Run 01 to 05 in order; each reads what the ones before it wrote to `data/`. A0, A1 and A2 are maps.
 
 | Notebook | What it does | Main outputs |
 |---|---|---|
@@ -12,5 +12,6 @@ Run 01 to 05 in order; each reads what the ones before it wrote to `data/`. A0 a
 | `05_noise` | 04 with correlation noise that shrinks with the time each station pair records together (√days), at one or more noise levels (`NSR`). The phase 1 pick uses only data recorded by the end of phase 1. Shows the noisy images next to 04's noise-free ones. | `results_05_noise.csv`, `mi_images_05_noise/` |
 | `A0_Maps` | Map of the existing stations (Mercury at Rotokawa and Ngā Tamariki, GeoNet) on a hillshade with lakes and rivers. | `figures/existing_stations_map.png`, `.pdf` |
 | `A1_Wairakei_Estate_Maps` | Checks every Trillium from 02 against Wairakei Estate's land use (large belt, other shelter/conservation area, or neither) and maps them with close-ups. Run after 02. | `estate_trilliums.csv`, `figures/estate_land_map.png`, `figures/estate_trillium_closeups.png` |
+| `A2_Property_Boundaries` | Maps the Trilliums, wide-grid nodes and existing stations over LINZ property boundaries (pale colours, neighbours differ; road parcels grey) and lists the property and parcel under each Trillium and node. Run after 02 and A0. Needs `nz-property-boundaries.shp` and `nz-primary-parcels.shp` from LINZ in `data/`. | `array_properties.csv`, `figures/array_property_boundaries.png` / `.pdf` |
 
 04 and 05 reuse their saved images unless `stations.csv`, `designs.json` or the imaging settings have changed.
